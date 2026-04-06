@@ -1,0 +1,71 @@
+{
+  "all_dopants": [
+    "Al",
+    "Co",
+    "Fe",
+    "Mg",
+    "Mn",
+    "Ni",
+    "Ti",
+    "Zr"
+  ],
+  "dopant_to_idx": {
+    "Al": 0,
+    "Co": 1,
+    "Fe": 2,
+    "Mg": 3,
+    "Mn": 4,
+    "Ni": 5,
+    "Ti": 6,
+    "Zr": 7
+  },
+  "sweep_levels": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "n_dopants": 8,
+  "m3gnet_model": "M3GNet-MP-2021.2.8-PES",
+  "type_counts": {
+    "0": 544,
+    "1": 13056,
+    "2": 30464,
+    "3": 10880
+  },
+  "test_metrics": {
+    "r2_capacity": 0.994909405708313,
+    "mae_capacity": 4.610036373138428,
+    "r2_ehull": 0.9997789263725281,
+    "mae_ehull": 2.1376870790845715e-05,
+    "combined_r2": 0.9963702619075775
+  },
+  "split": {
+    "train": 39696,
+    "val": 7006,
+    "test": 8242
+  },
+  "args": {
+    "predict": false,
+    "cif": null,
+    "models_dir": "models_v2/",
+    "topk": 10,
+    "csv": "17mar/full_dataset_v2.csv",
+    "cif_dir": "17mar/cif_files/",
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.001,
+    "w_cap": 1.0,
+    "w_ehull": 1.0,
+    "huber_delta": 1.0,
+    "accum_steps": 2,
+    "patience": 20,
+    "lr_patience": 8,
+    "freeze_encoder": false,
+    "out": "models_v2/",
+    "max_rows": null,
+    "val_frac": 0.15,
+    "test_frac": 0.15,
+    "m3gnet_model": "M3GNet-MP-2021.2.8-PES",
+    "num_workers": 8
+  }
+}

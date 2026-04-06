@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Rb3Li(GaO2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44587393
+_cell_length_b   5.78269855
+_cell_length_c   7.89237799
+_cell_angle_alpha   94.64709759
+_cell_angle_beta   89.63541252
+_cell_angle_gamma   89.67935426
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3Li(GaO2)4
+_chemical_formula_sum   'Rb3 Li1 Ga4 O8'
+_cell_volume   247.71882492
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.98480460  0.51028822  0.90518146  1
+  Rb  Rb1  1  0.51404646  0.91743500  0.36817789  1
+  Rb  Rb2  1  0.00956783  0.04000241  0.61390293  1
+  Li  Li3  1  0.50475481  0.33571597  0.20842045  1
+  Ga  Ga4  1  0.00699792  0.52556267  0.36745803  1
+  Ga  Ga5  1  0.50602297  0.49124257  0.61762223  1
+  Ga  Ga6  1  0.50482319  0.00042518  0.86968031  1
+  Ga  Ga7  1  0.00810578  0.03948546  0.12150898  1
+  O  O8  1  0.32591259  0.12066563  0.06126800  1
+  O  O9  1  0.33232729  0.44880403  0.40974634  1
+  O  O10  1  0.82694119  0.96681571  0.93146511  1
+  O  O11  1  0.82436431  0.57107367  0.56367622  1
+  O  O12  1  0.84969125  0.29656778  0.23131581  1
+  O  O13  1  0.38101126  0.72805115  0.76485912  1
+  O  O14  1  0.49588370  0.20409874  0.70013678  1
+  O  O15  1  0.01754487  0.80376581  0.26558035  1

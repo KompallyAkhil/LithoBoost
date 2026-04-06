@@ -1,0 +1,42 @@
+{
+  "dopant_list": [
+    "none",
+    "Al",
+    "Co",
+    "Fe",
+    "Mg",
+    "Mn",
+    "Ni",
+    "Ti",
+    "Zr"
+  ],
+  "dopant_to_idx": {
+    "none": 0,
+    "Al": 1,
+    "Co": 2,
+    "Fe": 3,
+    "Mg": 4,
+    "Mn": 5,
+    "Ni": 6,
+    "Ti": 7,
+    "Zr": 8
+  },
+  "test_metrics": {
+    "r2_capacity": 0.8752118945121765,
+    "mae_capacity": 21.53142547607422,
+    "r2_ehull": 0.46163326501846313,
+    "mae_ehull": 0.017925569787621498
+  },
+  "args": {
+    "csv": "data/processed_dataset.csv",
+    "cif_dir": "cif_files/",
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.0005,
+    "w_cap": 1.0,
+    "w_ehull": 0.3,
+    "freeze_encoder": true,
+    "out": "models/",
+    "max_rows": null
+  }
+}

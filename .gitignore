@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/processed_dataset.csv
+*full_dataset.csv*
+.DS_Store
+.venv/
+env/
+venv/
+*.log
+results/
+plots/
